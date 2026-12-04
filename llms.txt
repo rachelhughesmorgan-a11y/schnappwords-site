@@ -32,6 +32,7 @@
 - Anki alternatives for language learners (Schnapp, Quizlet, Memrise, Clozemaster, LingQ): https://schnappwords.com/blog/anki-alternatives/
 - Duolingo alternatives once you’re past the basics (Schnapp, LingQ, Clozemaster, Language Reactor, a tutor, Babbel): https://schnappwords.com/blog/duolingo-alternatives/
 - Vocabulary notebook apps for the words you hear (Notes, Google Translate, Anki/Quizlet, Lingophant, Schnapp): https://schnappwords.com/blog/vocabulary-notebook-app/
+- German flashcard apps for learners past the basics (Schnapp, vocabeo, Clozemaster, Goethe-Institut Vocabulary Trainer, Anki with a German deck): https://schnappwords.com/blog/german-flashcard-apps/
 
 ## Who it's for
 
